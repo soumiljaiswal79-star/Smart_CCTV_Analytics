@@ -1,0 +1,35 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache & artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+
+# Node / React frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Runtime data, logs, snapshots, models
+data/*.db
+data/*.db-wal
+data/*.db-shm
+logs/*.log
+snapshots/*.jpg
+snapshots/*.jpeg
+snapshots/*.png
+models/*.pt
+models/*.onnx
+
+# Local config overrides & IDE
+.env
+.vscode/
+.idea/
+*.tmp
